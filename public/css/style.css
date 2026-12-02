@@ -1,0 +1,66 @@
+:root {
+    color-scheme: dark;
+    --page: #0B0715;
+    --surface: rgba(23, 17, 39, 0.88);
+    --surface-raised: #171127;
+    --text: #F5F3FF;
+    --muted: #A1A1AA;
+    --accent: #A78BFA;
+    --accent-strong: #7C3AED;
+    --accent-glow: rgba(167, 139, 250, 0.22);
+    --border: rgba(196, 181, 253, 0.16);
+    --radius: 20px;
+    --shadow: 0 24px 60px rgba(0, 0, 0, 0.5);
+}
+
+body {
+    background:
+        radial-gradient(circle at 50% -8%, rgba(139, 92, 246, 0.22), transparent 48%),
+        radial-gradient(circle at 85% 20%, rgba(192, 132, 252, 0.12), transparent 40%),
+        var(--page);
+}
+
+#country:focus-visible {
+    border-color: rgba(167, 139, 250, 0.6);
+    background: rgba(167, 139, 250, 0.06);
+}
+
+#form1 button {
+    background: linear-gradient(135deg, #C4B5FD, #7C3AED);
+    color: #160B2B;
+    box-shadow: 0 6px 20px rgba(124, 58, 237, 0.3);
+}
+
+#form1 button:hover {
+    box-shadow: 0 10px 26px rgba(167, 139, 250, 0.35);
+}
+
+#form1 button:focus-visible {
+    outline-color: #DDD6FE;
+}
+
+#location {
+    border-color: rgba(167, 139, 250, 0.3);
+    background: linear-gradient(
+        135deg,
+        rgba(109, 40, 217, 0.3),
+        rgba(23, 17, 39, 0.95)
+    );
+    color: #EDE9FE;
+}
+
+.weather-card {
+    background: linear-gradient(
+        160deg,
+        rgba(46, 30, 75, 0.95),
+        rgba(20, 14, 35, 0.98)
+    );
+}
+
+.weather-card:hover {
+    border-color: rgba(167, 139, 250, 0.4);
+}
+
+#error {
+    border-color: rgba(248, 113, 113, 0.32);
+}
